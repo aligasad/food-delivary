@@ -1,0 +1,28 @@
+.header {
+  background: url("/header_img.png") no-repeat;
+  background-size: contain;
+  position: relative;
+  height: 34vw;
+
+  .header-contents {
+    animation: fadeIn 3s;
+    h2 {
+      font-weight: 500;
+      color: white;
+      font-size: max(4.5vw, 22px);
+      /* line-height: 6vw; */
+    }
+    .btn {
+      color: #747474;
+      font-weight: 500;
+      padding: 1vw 2.3vw;
+      background-color: white;
+      font-size: max(1vw, 13px);
+      border-radius: 50px;
+    }
+    .btn:hover{
+        background-color: orange;
+        color: white;
+    }
+  }
+}
